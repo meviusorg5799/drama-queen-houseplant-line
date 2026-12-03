@@ -13,7 +13,7 @@ def main() -> int:
         return 1
     text = source.read_text(encoding="utf-8").strip()
     if not text:
-        print("error: entry is blank; expected one non-empty line", file=sys.stderr)
+        print("error: entry is blank; expected one non-empty line of 1-140 characters", file=sys.stderr)
         return 1
     if "\n" in text or "\r" in text:
         print("error: entry must be a single line", file=sys.stderr)
